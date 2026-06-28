@@ -1,0 +1,67 @@
+/* Loader.module.css — Colorful dark theme */
+
+.loaderWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 2rem;
+  gap: 1.5rem;
+}
+
+/* ── Spinner Ring ── */
+.spinnerRing {
+  display: inline-block;
+  position: relative;
+  width: 70px;
+  height: 70px;
+}
+
+.spinnerRing div {
+  box-sizing: border-box;
+  display: block;
+  position: absolute;
+  width: 54px;
+  height: 54px;
+  margin: 8px;
+  border: 5px solid transparent;
+  border-radius: 50%;
+  animation: spinnerRotate 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+}
+
+.spinnerRing div:nth-child(1) {
+  border-top-color: #6366f1;
+  animation-delay: -0.45s;
+}
+
+.spinnerRing div:nth-child(2) {
+  border-top-color: #8b5cf6;
+  animation-delay: -0.3s;
+}
+
+.spinnerRing div:nth-child(3) {
+  border-top-color: #a78bfa;
+  animation-delay: -0.15s;
+}
+
+.spinnerRing div:nth-child(4) {
+  border-top-color: #c4b5fd;
+}
+
+@keyframes spinnerRotate {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loaderText {
+  color: #64748b;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; }
+  50%       { opacity: 1; }
+}
